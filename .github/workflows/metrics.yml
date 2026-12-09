@@ -172,3 +172,6 @@ jobs:
           plugin_music: yes
           plugin_music_playlist: ${{ secrets.APPLE_PLAYLIST }}
           plugin_music_limit: 20
+          plugins_errors_fatal: yes
+          retries: 3
+          retries_delay: 60
