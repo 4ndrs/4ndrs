@@ -6,38 +6,45 @@ Software Developer, passionate about Linux and Japanese culture.
 Dominican 🇩🇴 born living in Italy 🇮🇹.
 
 Currently in a codependent relationship with TypeScript.
-
-## Stats
-<picture>
-  <img align="center" width="49%" src="./header.svg" />
-</picture>
-<br/>
-<picture>
-  <img align="center" width="49%" src="./repositories.svg" />
-</picture>
-<picture>
-  <img align="center" width="49%" src="./acti_comm.svg" />
-</picture>
-
-<picture>
-  <img align="center" width="49%" src="./iso_calender.svg" />
-</picture>
-
-<picture>
-    <img align="center" width="49%" src="./issue_pr_lang.svg" />
-</picture>
-
-<picture>
-  <img align="center" width="49%" src="./github-habits.svg" />
-</picture>
-<picture>
-    <img align="center" width="49%"  src="./achievements.svg" />
-</picture>
 --->
 
-<picture>
-    <img align="center" width="49%"  src="./anilist.svg" />
-</picture>
-<picture>
-    <img align="top" width="49%"  src="./playlist.svg" />
-</picture>
+<!-- anime:start -->
+
+<p align="center"><img src="./profile/generated/tokyo.svg" alt="Anime stats from AniList" width="100%"></p>
+
+<details>
+<summary>Show genres and studios</summary>
+
+<p align="center"><img src="./profile/generated/breakdown.svg" alt="Genres among favorites and top anime studios" width="100%"></p>
+
+</details>
+
+<p align="center"><img src="./profile/generated/anime.svg" alt="Favorite series" width="100%"></p>
+
+<p align="center"><a href="https://anilist.co/anime/24" title="School Rumble — 2004 / 26 EP"><img src="./profile/generated/anime-24-4424bf4d080e59fc.svg" alt="School Rumble — 2004 / 26 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/18617" title="Girls und Panzer Movie — 2015 / 1 EP"><img src="./profile/generated/anime-18617-b3a1c40e2ca18c7c.svg" alt="Girls und Panzer Movie — 2015 / 1 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/232" title="Cardcaptor Sakura — 1998 / 70 EP"><img src="./profile/generated/anime-232-283d50fa5415a436.svg" alt="Cardcaptor Sakura — 1998 / 70 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/105857" title="Star☆Twinkle Precure — 2019 / 49 EP"><img src="./profile/generated/anime-105857-4bd78f00059d9247.svg" alt="Star☆Twinkle Precure — 2019 / 49 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/15061" title="Aikatsu! — 2012 / 50 EP"><img src="./profile/generated/anime-15061-f8b1360666ec0274.svg" alt="Aikatsu! — 2012 / 50 EP" width="19%"></a><br><img src="./profile/generated/series-1.svg" alt="" width="100%"></p>
+
+<p align="center"><a href="https://anilist.co/anime/136119" title="Waccha PriMagi! — 2021 / 51 EP"><img src="./profile/generated/anime-136119-4b867f5c5112f25d.svg" alt="Waccha PriMagi! — 2021 / 51 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/14397" title="Chihayafuru 2 — 2013 / 25 EP"><img src="./profile/generated/anime-14397-216a09677dd676f1.svg" alt="Chihayafuru 2 — 2013 / 25 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/5671" title="Saki — 2009 / 25 EP"><img src="./profile/generated/anime-5671-26a4df94b90e4ded.svg" alt="Saki — 2009 / 25 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/21455" title="NEW GAME! — 2016 / 12 EP"><img src="./profile/generated/anime-21455-e2be38d90095e68f.svg" alt="NEW GAME! — 2016 / 12 EP" width="19%"></a>&#8201;<a href="https://anilist.co/anime/98436" title="Mahoutsukai no Yome — 2017 / 24 EP"><img src="./profile/generated/anime-98436-fc0cdc04e4040803.svg" alt="Mahoutsukai no Yome — 2017 / 24 EP" width="19%"></a><br><img src="./profile/generated/series-2.svg" alt="" width="100%"></p>
+
+<p align="center"><a href="./anime.md" title="View all 65 series"><img src="./profile/generated/open-anime.svg" alt="View all 65 series" width="100%"></a></p>
+
+<p align="center"><img src="./profile/generated/cast.svg" alt="Favorite characters" width="100%"></p>
+
+<p align="center"><a href="https://anilist.co/character/2671" title="Sakura Kinomoto"><img src="./profile/generated/character-2671-dfd2e6f72cb5d3df.svg" alt="Sakura Kinomoto" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/3120" title="Tomoyo Daidouji"><img src="./profile/generated/character-3120-5ef1e57c907e7e4c.svg" alt="Tomoyo Daidouji" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/198" title="Tenma Tsukamoto"><img src="./profile/generated/character-198-923dc4a074264bc7.svg" alt="Tenma Tsukamoto" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/7156" title="Miku Hatsune"><img src="./profile/generated/character-7156-96e5dc78117db171.svg" alt="Miku Hatsune" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/199" title="Kenji Harima"><img src="./profile/generated/character-199-6ccb073441f151e2.svg" alt="Kenji Harima" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/71343" title="Ranko Kanzaki"><img src="./profile/generated/character-71343-a5490ed1838af6bb.svg" alt="Ranko Kanzaki" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/220994" title="Kanade Ariya"><img src="./profile/generated/character-220994-c3e590bfc3a54f47.svg" alt="Kanade Ariya" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/65865" title="Rikka Takanashi"><img src="./profile/generated/character-65865-4b741afc26f6bf59.svg" alt="Rikka Takanashi" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/55711" title="SG550"><img src="./profile/generated/character-55711-c8cc1b54cfcc1c03.svg" alt="SG550" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/23602" title="Shinobu Oshino"><img src="./profile/generated/character-23602-c7cfbeedd44de3e2.svg" alt="Shinobu Oshino" width="8.6%"></a></p>
+
+<p align="center"><a href="https://anilist.co/character/89026" title="Akane Sakurada"><img src="./profile/generated/character-89026-57779237ec783f91.svg" alt="Akane Sakurada" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/120649" title="Kaguya Shinomiya"><img src="./profile/generated/character-120649-2bd9b8c271ff1c3e.svg" alt="Kaguya Shinomiya" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/122425" title="Ako Hatoda"><img src="./profile/generated/character-122425-90701ec2633488f0.svg" alt="Ako Hatoda" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/163913" title="Champe"><img src="./profile/generated/character-163913-161db7ade121e561.svg" alt="Champe" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/163919" title="Lavie"><img src="./profile/generated/character-163919-9bc90922260967db.svg" alt="Lavie" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/22036" title="Koyomi Araragi"><img src="./profile/generated/character-22036-76d355f9d48d0897.svg" alt="Koyomi Araragi" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/22052" title="Mayoi Hachikuji"><img src="./profile/generated/character-22052-133efdd45e1e30a6.svg" alt="Mayoi Hachikuji" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/20626" title="Ruiko Saten"><img src="./profile/generated/character-20626-c8d6336c3c019a9f.svg" alt="Ruiko Saten" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/13701" title="Mikoto Misaka"><img src="./profile/generated/character-13701-c4ca9b1bcf8d9af8.svg" alt="Mikoto Misaka" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/67451" title="Ichigo Hoshimiya"><img src="./profile/generated/character-67451-ed220cdbbc26a5d8.svg" alt="Ichigo Hoshimiya" width="8.6%"></a></p>
+
+<p align="center"><a href="https://anilist.co/character/89893" title="Yume Nijino"><img src="./profile/generated/character-89893-f32e7f12c56c0b9a.svg" alt="Yume Nijino" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/207" title="Tooru Honda"><img src="./profile/generated/character-207-c4fe99ba7804b2ab.svg" alt="Tooru Honda" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/132208" title="Merc"><img src="./profile/generated/character-132208-26bb32f8c88c4162.svg" alt="Merc" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/122588" title="Aries Spring"><img src="./profile/generated/character-122588-70e797f233c0e200.svg" alt="Aries Spring" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/147634" title="Adele Von Ascham"><img src="./profile/generated/character-147634-137e7c6cd1017cf8.svg" alt="Adele Von Ascham" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/147637" title="Marcela"><img src="./profile/generated/character-147637-46844392a4b742c0.svg" alt="Marcela" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/145165" title="Erika  Meinohama"><img src="./profile/generated/character-145165-eb7a7b1bce7418f7.svg" alt="Erika  Meinohama" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/126962" title="Akira Oono"><img src="./profile/generated/character-126962-b0f66a4c4cad3259.svg" alt="Akira Oono" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/127808" title="Koharu Hidaka"><img src="./profile/generated/character-127808-4d55b9e0038a01ef.svg" alt="Koharu Hidaka" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/46163" title="Nico Yazawa"><img src="./profile/generated/character-46163-f0b27b2db1d24a4e.svg" alt="Nico Yazawa" width="8.6%"></a></p>
+
+<p align="center"><a href="https://anilist.co/character/161654" title="Yume Hinata"><img src="./profile/generated/character-161654-47c5bd8a9155a5b1.svg" alt="Yume Hinata" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/129137" title="Katarina Claes"><img src="./profile/generated/character-129137-d754a4f9ff4333d1.svg" alt="Katarina Claes" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/33451" title="Koko Hekmatyar"><img src="./profile/generated/character-33451-7177ae7d4175565f.svg" alt="Koko Hekmatyar" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/127745" title="Tsubame Kamoi"><img src="./profile/generated/character-127745-d8ed954e67c60972.svg" alt="Tsubame Kamoi" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/131475" title="Miyako Hoshino"><img src="./profile/generated/character-131475-2634105536f7e5c8.svg" alt="Miyako Hoshino" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/131477" title="Hinata Hoshino"><img src="./profile/generated/character-131477-08656597fb853b1f.svg" alt="Hinata Hoshino" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/126071" title="Tanjirou Kamado"><img src="./profile/generated/character-126071-1ae3babd1c59b592.svg" alt="Tanjirou Kamado" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/127518" title="Nezuko Kamado"><img src="./profile/generated/character-127518-9095f657818aa8af.svg" alt="Nezuko Kamado" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/127721" title="Kaguya Shirayuri"><img src="./profile/generated/character-127721-6db0a919d0fd6e92.svg" alt="Kaguya Shirayuri" width="8.6%"></a>&#8201;<a href="https://anilist.co/character/200612" title="Ayako Kuroba"><img src="./profile/generated/character-200612-b424122722f971d8.svg" alt="Ayako Kuroba" width="8.6%"></a></p>
+
+<p align="center"><a href="./characters.md" title="View all 259 characters"><img src="./profile/generated/open-characters.svg" alt="View all 259 characters" width="100%"></a></p>
+
+<!-- anime:end -->
+
+<!-- music:start -->
+
+<p align="center">
+  <img src="./profile/generated/fuji.svg" width="100%" alt="アニソン · Apple Music" />
+</p>
+
+<!-- music:end -->

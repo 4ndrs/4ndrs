@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="68" viewBox="0 0 800 68"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"Hiragino Sans","Noto Sans CJK JP",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.primary{fill:#1c202b}.secondary{fill:#515d70}.accent{fill:#b24050}.edge{fill:#dad9e3}@media(prefers-color-scheme:dark){.primary{fill:#eff2f8}.secondary{fill:#aab5c5}.accent{fill:#fda89c}.edge{fill:#333646}}
+@media (prefers-reduced-motion:no-preference){
+.level{transform-box:fill-box;transform-origin:center bottom;animation:b .9s ease-in-out infinite alternate}
+@keyframes clouds{to{transform:translateX(-22px)}}.clouds{animation:clouds 15s ease-in-out infinite alternate}
+@keyframes b{0%{transform:scaleY(.28)}35%{transform:scaleY(.87)}58%{transform:scaleY(.48)}100%{transform:scaleY(1.15)}}
+.spark{animation:light 3.6s ease-in-out infinite}.shine{animation:light 2.8s ease-in-out infinite}
+@keyframes light{0%,100%{opacity:.34}45%{opacity:1}72%{opacity:.52}}
+.train{animation:roll 22s linear -8s infinite}@keyframes roll{from{transform:translateX(866px)}to{transform:translateX(-274px)}}
+.comet{animation:sky 8s ease-out -1s infinite}@keyframes sky{0%{transform:translate(130px,-48px);opacity:0}6%{opacity:1}18%,100%{transform:translate(-170px,60px);opacity:0}}
+.float{animation:bob 4.5s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-4px)}}
+}</style><g transform="translate(16 34) scale(1.65)"><path class="spark" style="animation-delay:-0.8s" d="M0-9Q.8-.8 7 0Q.8.8 0 9Q-.8.8-7 0Q-.8-.8 0-9" fill="#ef938f"/></g><g transform="translate(30 25) scale(0.62)"><path class="spark" style="animation-delay:-2s" d="M0-9Q.8-.8 7 0Q.8.8 0 9Q-.8.8-7 0Q-.8-.8 0-9" fill="#ef938f"/></g><text x="46" y="45" font-size="27" font-weight="720" fill="currentColor" class="primary" letter-spacing="-.75">Favorite series</text><rect x="316" y="42" width="368" height="1" rx="0" fill="none" class="edge"/><path d="M442 43Q477 39 495 23L501 17 510 17 518 24Q538 39 571 43Z" fill="#796389" /><path d="M478 35L495 23 501 17 510 17 518 24 529 32 515 27 519 32 509 26 505 30 503 24 491 33 496 27Z" fill="#fda89c" /><g transform="translate(543 21) scale(0.58)"><path class="spark" style="animation-delay:-0.5s" d="M0-9Q.8-.8 7 0Q.8.8 0 9Q-.8.8-7 0Q-.8-.8 0-9" fill="#fda89c"/></g><text x="706" y="45" font-size="12" font-weight="700" fill="currentColor" class="accent mono" letter-spacing="1.2">65 TOTAL</text></svg>

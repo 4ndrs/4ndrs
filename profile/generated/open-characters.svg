@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="51" viewBox="0 0 800 51"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"Hiragino Sans","Noto Sans CJK JP",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.primary{fill:#1c202b}.secondary{fill:#515d70}.accent{fill:#b24050}.edge{fill:#dad9e3}@media(prefers-color-scheme:dark){.primary{fill:#eff2f8}.secondary{fill:#aab5c5}.accent{fill:#fda89c}.edge{fill:#333646}}
+</style><style>
+    .label{fill:#812f43}.rule{stroke:#d9d4e5}
+    @media(prefers-color-scheme:dark){.label{fill:#ffc2ac}.rule{stroke:#35364b}}
+    @media(prefers-reduced-motion:no-preference){.arrow{animation:move 2s ease-in-out infinite}@keyframes move{50%{transform:translateX(4px)}}}
+    </style>
+    <path class="rule" d="M24 24H247M553 24H776"/>
+    <g transform="translate(247 24) scale(0.9)"><path class="spark" style="animation-delay:-0s" d="M0-9Q.8-.8 7 0Q.8.8 0 9Q-.8.8-7 0Q-.8-.8 0-9" fill="#ef938f"/></g>
+    <text x="391" y="30" font-size="18" font-weight="650" fill="currentColor" class="label" text-anchor="middle">View all 259 characters</text>
+    <path class="arrow" d="M522 24h17m-7-7 7 7-7 7" stroke="#e6847e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
