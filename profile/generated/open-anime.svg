@@ -8,5 +8,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Ar
     </style>
     <path class="rule" d="M24 24H274M526 24H776"/>
     <g transform="translate(274 24) scale(0.9)"><path class="spark" style="animation-delay:-0s" d="M0-9Q.8-.8 7 0Q.8.8 0 9Q-.8.8-7 0Q-.8-.8 0-9" fill="#ef938f"/></g>
-    <text x="391" y="30" font-size="18" font-weight="650" fill="currentColor" class="label" text-anchor="middle">View all 65 series</text>
+    <text x="391" y="30" font-size="18" font-weight="650" fill="currentColor" class="label" text-anchor="middle">View all 66 series</text>
     <path class="arrow" d="M495 24h17m-7-7 7 7-7 7" stroke="#e6847e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
